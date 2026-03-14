@@ -1,0 +1,167 @@
+{
+	"compiler": {
+		"version": "0.8.21+commit.d9974bed"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "sender",
+						"type": "address"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "amount",
+						"type": "uint256"
+					}
+				],
+				"name": "Deposit",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "to",
+						"type": "address"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "amount",
+						"type": "uint256"
+					}
+				],
+				"name": "Withdraw",
+				"type": "event"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "fallback"
+			},
+			{
+				"inputs": [],
+				"name": "deposit",
+				"outputs": [],
+				"stateMutability": "payable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "getBalance",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "owner",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address payable",
+						"name": "to",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "amount",
+						"type": "uint256"
+					}
+				],
+				"name": "sendEther",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "receive"
+			}
+		],
+		"devdoc": {
+			"details": "Simple Ethereum wallet contract where only the owner can send Ether. Supports deposits, withdrawals, balance checking, and receiving ETH directly.",
+			"kind": "dev",
+			"methods": {
+				"constructor": {
+					"details": "Constructor sets the deployer as owner"
+				},
+				"deposit()": {
+					"details": "Deposit ETH into the wallet"
+				},
+				"getBalance()": {
+					"details": "Returns the current wallet balance"
+				},
+				"sendEther(address,uint256)": {
+					"details": "Send ETH from wallet to a specified address",
+					"params": {
+						"amount": "Amount in wei to send",
+						"to": "Recipient address"
+					}
+				}
+			},
+			"title": "MyWallet",
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/MyWallet.sol": "MyWallet"
+		},
+		"evmVersion": "shanghai",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/MyWallet.sol": {
+			"keccak256": "0x3db6f553e73296bc775b742b658de3de3766875f2b746ebe70c5b873f11d7c1f",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://0688eb62974689a3a4eab89f4b077393f5ff6a8f4859866223b56b1c3a27f32f",
+				"dweb:/ipfs/QmZxhKPXmSHBS4dQChiBmRASqV3tfTjvCgEHvoz5BqrLeG"
+			]
+		}
+	},
+	"version": 1
+}
